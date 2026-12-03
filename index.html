@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advancedata HR Portal Backup</title>
+<meta name="description" content="Internal tool that copies encrypted backups of the Advancedata Network HR portal to the company's own Google Drive.">
+<style>
+  :root { --text:#1f2937; --muted:#6b7280; --line:#e5e7eb; --accent:#ea580c; --bg:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width:720px; margin:0 auto; padding:56px 20px 64px; }
+  .mark { display:inline-grid; place-items:center; width:44px; height:44px; border-radius:12px; background:var(--accent); color:#fff; font-weight:700; font-size:20px; }
+  h1 { font-size:28px; line-height:1.25; margin:18px 0 6px; }
+  .sub { color:var(--muted); margin:0 0 28px; }
+  h2 { font-size:18px; margin:32px 0 8px; }
+  ul { padding-left:20px; }
+  li { margin:4px 0; }
+  .box { border:1px solid var(--line); border-radius:12px; padding:16px 18px; background:#fafafa; }
+  a { color:#c2410c; }
+  footer { margin-top:48px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:14px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="mark" aria-hidden="true">A</div>
+  <h1>Advancedata HR Portal Backup</h1>
+  <p class="sub">An internal tool of Advancedata Network. It is not offered to the public.</p>
+
+  <div class="box">
+    Every night, this tool copies encrypted backup files of the company's internal HR leave portal to a folder in
+    Advancedata Network's own Google Drive, so the data can be restored if the portal's server is lost.
+  </div>
+
+  <h2>What it does</h2>
+  <ul>
+    <li>Uploads the portal's nightly backup files to one Google Drive folder that belongs to the company.</li>
+    <li>Removes backup files in that folder once they are older than the company's retention period.</li>
+    <li>Downloads a backup file from that folder when the portal has to be restored.</li>
+  </ul>
+
+  <h2>What it does not do</h2>
+  <ul>
+    <li>It does not read, change or share any other files in Google Drive.</li>
+    <li>It does not access email, contacts, calendars or any other Google service.</li>
+    <li>It has no users outside Advancedata Network and no public sign-up.</li>
+  </ul>
+
+  <h2>Security</h2>
+  <p>Backup files are encrypted on the company's server before they are uploaded, so Google Drive only ever holds
+  encrypted files. The key to decrypt them is kept by the company, outside Google.</p>
+
+  <p>Read the <a href="privacy.html">privacy policy</a>.</p>
+
+  <footer>© Advancedata Network · Singapore and Malaysia</footer>
+</main>
+</body>
+</html>
